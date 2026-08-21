@@ -68,6 +68,6 @@ DEFAR augments the Flow Matching objective with two self-rectifying signals obta
 
 ## Star History
 
-<a href="https://www.star-history.com/#wuliwuliy/DEFAR&type=date&legend=top-left">
+<a href="[https://www.star-history.com/#wuliwuliy/DEFAR&type=date&legend=top-left](https://www.star-history.com/?type=date&legend=top-left&repos=wuliwuliy%2FDEFAR)">
   <img src="https://api.star-history.com/svg?repos=wuliwuliy/DEFAR&type=date&legend=top-left" alt="Star history chart">
 </a>
